@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu me Chamo Victor Hugo! 👋
 
-<!--
-**NoteVH/NoteVH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor focado em criar soluções dinâmicas e funcionais. Adoro explorar novas tecnologias e transformar ideias em código.
 
-Here are some ideas to get you started:
+### 🛠 Minhas Tecnologias
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📚 No Radar (Estudando no momento)
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
+*Atualmente focado em dominar o ecossistema .NET e C#.*
+
+### 🚀 Onde me encontrar
+[LinkedIn](linkedin.com/in/victor-hugo-reinaldo-pinho) | [Email](victorhugopinho10@gmail.com)
