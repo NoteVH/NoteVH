@@ -1,15 +1,15 @@
-# Olá, eu me Chamo Victor Hugo! 👋
+# Hello, I'm Victor Hugo! 👋
 
-Desenvolvedor focado em criar soluções dinâmicas e funcionais. Adoro explorar novas tecnologias e transformar ideias em código.
+Developer focused on creating dynamic and functional solutions. I love exploring new technologies and turning ideas into code.
 
-### 🛠 Minhas Tecnologias
+### 🛠 My Tech Stack
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 
-### 📚 No Radar (Estudando no momento)
+### 📚 On My Radar (Currently Studying)
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-*Atualmente focado em dominar o ecossistema .NET e C#.*
+*Currently focused on mastering the .NET ecosystem and C#.*
 
-### 🚀 Onde me encontrar
-[LinkedIn](linkedin.com/in/victor-hugo-reinaldo-pinho) | [Email](victorhugopinho10@gmail.com)
+### 🚀 Let's Connect
+[LinkedIn](https://linkedin.com/in/victor-hugo-reinaldo-pinho) | [Email](mailto:victorhugopinho10@gmail.com)
